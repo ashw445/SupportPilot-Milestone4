@@ -1,0 +1,112 @@
+[
+  {
+    "id": "NET-001",
+    "title": "Mobile network signal and coverage troubleshooting",
+    "category": "Network Connectivity",
+    "services": [
+      "mobile",
+      "voice",
+      "4g",
+      "5g"
+    ],
+    "content": "Confirm the affected location and whether the issue affects one handset or multiple customers. Toggle airplane mode for 15 seconds and reconnect. Restart the handset and confirm the SIM is enabled. Check network mode is set to automatic and install carrier settings if available. Test the SIM in another compatible handset when possible. Check the operator outage and coverage notice for the area. If calls, SMS and data remain unavailable, record the location, device model, signal indicator and start time for network operations."
+  },
+  {
+    "id": "NET-002",
+    "title": "Broadband, fibre and router connectivity",
+    "category": "Network Connectivity",
+    "services": [
+      "broadband",
+      "fiber",
+      "wifi"
+    ],
+    "content": "Check power and optical or broadband indicator lights on the ONT and router. Confirm fibre and Ethernet cables are seated without bending the fibre cable. Restart the ONT and router and allow them to register. Test a wired connection and another device to isolate Wi-Fi from broadband. Check for a local outage or maintenance notice. If the LOS light remains red or service does not return, capture the ONT serial number, router status and service address for the fibre network team."
+  },
+  {
+    "id": "SPEED-001",
+    "title": "Slow mobile data or broadband speed",
+    "category": "Internet Speed",
+    "services": [
+      "mobile data",
+      "broadband",
+      "5g",
+      "4g"
+    ],
+    "content": "Run a speed test near the router or in an area with stronger mobile signal. Record download, upload, latency and test time. Pause large downloads and disconnect unused devices. Restart the handset or router and test again. For Wi-Fi, compare with a wired test and use the 5 GHz band when supported. Compare results with the subscribed plan and fair-use policy. If speeds remain below the plan, attach test results, location and affected time window for network optimisation."
+  },
+  {
+    "id": "BILL-001",
+    "title": "Telecom invoice, roaming and unexpected charges",
+    "category": "Billing & Payments",
+    "services": [
+      "postpaid",
+      "billing",
+      "roaming"
+    ],
+    "content": "Review the itemised invoice and billing period. Identify the disputed charge, date, amount and service line. Check add-on packs, international roaming, premium SMS and usage records. Compare charges with the active plan and any recent plan change. Do not share OTPs or full payment card details. Raise a billing dispute with the invoice number and transaction reference. The billing team should verify usage records and provide an adjustment or explanation."
+  },
+  {
+    "id": "PAY-001",
+    "title": "Recharge, top-up and payment not reflected",
+    "category": "Billing & Payments",
+    "services": [
+      "prepaid",
+      "recharge",
+      "payment"
+    ],
+    "content": "Check the recharge status in the operator app and bank or payment provider. Verify the mobile number or account identifier and recharge amount. Check whether the transaction is pending before attempting another payment. Save the transaction reference and timestamp. Refresh the account balance or restart the handset after a successful recharge. If payment is debited but the pack is not active after the stated processing window, submit the transaction reference to payment support."
+  },
+  {
+    "id": "SIM-001",
+    "title": "SIM activation, replacement and eSIM support",
+    "category": "SIM & Activation",
+    "services": [
+      "sim",
+      "esim",
+      "activation"
+    ],
+    "content": "Confirm whether this is a new SIM, replacement SIM or eSIM transfer. Check that the customer has completed the operator's identity verification process. Restart the handset and confirm the SIM is detected and enabled. For eSIM, verify the device supports eSIM and that the activation QR or profile has not already been used. Never request or store an OTP or full identity document in a ticket. If activation remains pending, route the case to SIM provisioning with the order or request reference."
+  },
+  {
+    "id": "PORT-001",
+    "title": "Mobile number portability and porting status",
+    "category": "Number Portability",
+    "services": [
+      "MNP",
+      "porting"
+    ],
+    "content": "Confirm the port request reference and submission date. Check eligibility, outstanding dues and any minimum service-period requirements applicable to the account. Confirm the porting code has not expired and that the subscriber details match the current operator records. Explain that porting completion depends on the regulatory and operator process. If the expected porting window has passed, route the reference and current SIM status to number portability operations."
+  },
+  {
+    "id": "PLAN-001",
+    "title": "Plan change, add-on and data allowance",
+    "category": "Plans & Add-ons",
+    "services": [
+      "plan",
+      "data pack",
+      "add-on"
+    ],
+    "content": "Confirm the current plan and requested plan or add-on. Check eligibility, renewal date, price, taxes and any pro-rated charges. Review whether the add-on is queued, active or expired. Explain any fair-use policy or speed restriction clearly. Do not change a plan without customer confirmation and required authentication. Route mismatched plan provisioning to the product or billing team with the account reference."
+  },
+  {
+    "id": "CARE-001",
+    "title": "Account access and customer care request",
+    "category": "Account & Customer Care",
+    "services": [
+      "account",
+      "app",
+      "profile"
+    ],
+    "content": "Confirm the affected account or app function and capture the exact error message. Verify the customer's identity using the operator's approved process before account changes or disclosure. Do not ask for passwords, PINs or OTPs. Check app version, connectivity and whether the issue occurs on another device. Record previous interaction references and the requested outcome. Route unresolved access or profile changes to the customer care team."
+  },
+  {
+    "id": "OUT-001",
+    "title": "Service outage and incident handling",
+    "category": "Service Outage",
+    "services": [
+      "outage",
+      "network incident"
+    ],
+    "content": "Record the affected service, approximate start time, service area or PIN code and whether multiple users are affected. Check the operator's incident and maintenance notices. Avoid asking customers to repeatedly reset equipment during a confirmed area outage. Link related complaints to the same incident when an incident reference exists. Escalate widespread loss of service to network operations with impact area, affected service and customer count when known."
+  }
+]
