@@ -128,3 +128,14 @@ Jira is enabled when `JIRA_URL`, `JIRA_EMAIL`, `JIRA_API_TOKEN` and `JIRA_PROJEC
 python -m compileall .
 python -m unittest discover -s tests -v
 ```
+## Team Members
+
+Ashwin Raghu (Me)
+Kajal Singh
+Dhanusree Narasimhan
+Deepthi Rampilla
+Jayasri
+Srikanth
+
+## About this project
+This is part of the Infosys Springboard Intership
